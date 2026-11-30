@@ -16,7 +16,7 @@ lang: hi-IN
 
 <span id="об-авторе"></span>
 ## लेखक के बारे में
-मारुस्या नाव्का (2001, सेंट पीटर्सबर्ग) — कवि, पंक और संगीतकार। «Собачья родинка» काव्य के रचनाकार। [[voxcatoblepae|Vox Catoblepae]] 2025 के विजेता।
+मारुस्या नाव्का (2001, सेंट पीटर्सबर्ग) — कवि, पंक और संगीतकार। «Собачья родинка» काव्य और [[biastape|तिरछी किनारी]] कविता-संग्रह की रचनाकार। [[voxcatoblepae|Vox Catoblepae]] 2025 के विजेता।
 
 *फ़ोटो: [[asp|अलेक्सान्द्र स्पिरिदोनोव-जूनियर]], 2026।*
 
@@ -43,10 +43,17 @@ lang: hi-IN
 
 <span id="интервью"></span>
 ## साक्षात्कार
-- [[interviews/marusya-navka-kosaya-beyka|«косая бейка», कविता, संगीत और रंगमंच पर]], अगस्त 2026।
+- [मारुस्या नाव्का: वास्तविकता के टुकड़े](https://telegra.ph/MARUSYA-NAVKA-KUSOCHKI-REALNOSTI-11-30), [वन के लेखक](https://t.me/lesnieavtory), नवंबर 2026।
+- [[interviews/marusya-navka-kosaya-beyka|«косая бейка», कविता, संगीत और रंगमंच पर]], कातोब्लेपस, अगस्त 2026।
+
+<span id="стихи"></span>
+## कविताएँ
+- [Waves](https://waves.rs/authors/212)
+- [Polutona](https://polutona.ru/?show=marusya_navka)
 
 <span id="музыка"></span>
 ## संगीत
+- इंडी-पॉप बैंड «бобок», ऐंटी-फ़ोक / weird pop एल्बम [Спасибо, Мария](https://zvonko.link/eto), 2026।
 - इंडी-पॉप बैंड «бобок», एल्बम [Спасибо, Мария](https://zvonko.link/spasibomaria), 2026।
 
 <span id="театр"></span>
