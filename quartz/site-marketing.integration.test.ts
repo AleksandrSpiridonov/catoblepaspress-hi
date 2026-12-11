@@ -35,7 +35,7 @@ test("production homepage exposes the canonical marketing and analytics contract
 
 test("Hindi homepage keeps reading, club and contact routes", () => {
   const homepage = readFileSync(join(process.cwd(), "content", "index.md"), "utf8")
-  for (const target of ["published/biastape#Заказать", "journal/index", "projects/filmclub", "projects/bookclub"]) assert.ok(homepage.includes("[[" + target + "|"))
+  for (const target of ["published/angst-und-anwesenheit#प्रारंभिक अनुरोध", "journal/index", "projects/filmclub", "projects/bookclub"]) assert.ok(homepage.includes("[[" + target + "|"))
   assert.match(homepage, /lang: hi-IN/)
   assert.match(homepage, /mailto:vox@catoblepaspress.ru/)
   assert.match(homepage, /mailto:ungh@catoblepaspress.ru/)
