@@ -15,7 +15,7 @@ aliases:
 
 पहला कविता-संग्रह। मुद्रित और डिजिटल संस्करण प्रकाशन की तैयारी में हैं।
 
-![Angst und Anwesenheit](https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp)
+<img src="https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp" alt="Angst und Anwesenheit" width="420" style="max-width: 100%; height: auto;" loading="lazy">
 
 **[[published/angst-und-anwesenheit#प्रारंभिक अनुरोध|प्रारंभिक अनुरोध भेजें →]]**
 
