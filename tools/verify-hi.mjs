@@ -10,7 +10,7 @@ import YAML from "yaml"
 const config = YAML.parse(fs.readFileSync("quartz.config.yaml", "utf8")).configuration
 const base = new URL(`https://${config.baseUrl}/`)
 const pages = fs.readdirSync("content", { recursive: true }).filter(file => file.endsWith(".md") && /\nlang: hi-IN\r?\n/.test(fs.readFileSync(path.join("content", file), "utf8")))
-assert.equal(pages.length, 60)
+assert.equal(pages.length, 61)
 const problems = []
 for (const file of pages) {
   const slug = slugifyFilePath(file.replaceAll("\\", "/"))
@@ -44,8 +44,8 @@ const homepage = fs.readFileSync("public/index.html", "utf8")
 assert.match(homepage, /खोजें/)
 assert.match(homepage, /विषय-सूची|सामग्री/)
 const catalogue = fs.readFileSync("public/published/index.html", "utf8")
-assert.match(catalogue, /5 में से 5 प्रविष्टियाँ/)
-assert.doesNotMatch(catalogue, /Showing 5 of 5 entries|Показано 5 из 5/)
+assert.match(catalogue, /6 में से 6 प्रविष्टियाँ/)
+assert.doesNotMatch(catalogue, /Showing 6 of 6 entries|Показано 6 из 6/)
 assert.equal(fs.readFileSync("public/CNAME", "utf8").trim(), base.hostname)
 const scripts = fs.readdirSync("public", { recursive: true }).filter(f => f.endsWith(".js")).map(f => fs.readFileSync(path.join("public", f), "utf8")).join("\n")
 assert.doesNotMatch(scripts, /mc\.yandex\.ru/)
@@ -67,7 +67,7 @@ assert.match(excerpt, /mailto:ungh@catoblepaspress.ru/)
 assert.match(excerpt, /पूरा रूसी पाठ पढ़ें →\]\(https:\/\/catoblepaspress.ru\/publications\/almighty\)/)
 console.log("Verified excluded translations and bounded Almighty excerpt with publisher contact and full Russian text link.")
 
-for (const [club, expected] of [["bookclub", 27], ["filmclub", 43]]) {
+for (const [club, expected] of [["bookclub", 29], ["filmclub", 47]]) {
   const html = fs.readFileSync("public/projects/" + club + ".html", "utf8")
   let rows = 0
   visit(fromHtml(html), "element", node => {
@@ -84,7 +84,7 @@ const vox = fs.readFileSync("public/projects/voxcatoblepae.html", "utf8")
 assert.equal((vox.match(/class="issue-page"/g) ?? []).length, 16)
 assert.match(vox, /वीडियो, ध्वनि और पृष्ठों की छवियाँ अपनी मूल भाषा में हैं/)
 assert.match(vox, /2025 के आमंत्रण का अभिलेख/)
-console.log("Verified 27 book meetings, 43 film meetings, 16 anthology pages and archived call labelling.")
+console.log("Verified 29 book meetings, 47 film meetings, 16 anthology pages and archived call labelling.")
 
 // All publishable source pages must be translated or explicitly preserved.
 for (const file of fs.readdirSync('content', {recursive:true}).filter(f=>f.endsWith('.md'))) {
