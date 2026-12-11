@@ -11,6 +11,14 @@ aliases:
 ![[editions.base]]
 पुस्तकों के मूल शीर्षक नीचे दिए गए हैं। उनके परिचय हिंदी में पढ़े जा सकते हैं; पुस्तकों के पाठ अपनी मूल भाषा में हैं।
 
+### [[angst-und-anwesenheit|Angst und Anwesenheit — यूरी ओलेनेव]]
+
+पहला कविता-संग्रह। मुद्रित और डिजिटल संस्करण प्रकाशन की तैयारी में हैं।
+
+![Angst und Anwesenheit](https://media.catoblepaspress.ru/books/angst-und-anwesenheit/cover.webp)
+
+**[[angst-und-anwesenheit#प्रारंभिक अनुरोध|प्रारंभिक अनुरोध भेजें →]]**
+
 ### [[new-ideas-in-art|«Новые идеи в искусстве» — येव्गेनी मेदवेदेव]]
 कला पर पुस्तक, 2026। प्रकाशन की तैयारी में।
 

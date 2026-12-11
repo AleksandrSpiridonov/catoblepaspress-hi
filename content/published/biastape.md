@@ -10,6 +10,7 @@ status: आदेश के लिए उपलब्ध
 formats:
   - मुद्रित पुस्तक
   - PDF
+  - EPUB
 cover: https://catoblepaspress.ru/images/biastape.webp
 lang: hi-IN
 ---
