@@ -2,6 +2,7 @@
 aliases:
   - Константин Верстуков
 title: कोन्स्तान्तिन वेर्स्तुकोव
+avatar: https://media.catoblepaspress.ru/authors/kovers/kovers.webp
 description: विज्ञान-कथा लेखक, भाषाविद् और कृत्रिम भाषा के रचनाकार; «दो
   साम्राज्यों की गाथा» लघु-उपन्यास चक्र के लेखक
 tags:
@@ -9,6 +10,9 @@ tags:
   - भाषाविद्
 lang: hi-IN
 ---
+
+<img src="https://media.catoblepaspress.ru/authors/kovers/kovers.webp" alt="कोन्स्तान्तिन वेर्स्तुकोव" loading="lazy">
+
 <span id="об-авторе"></span>
 ## लेखक के बारे में
 कोन्स्तान्तिन वेर्स्तुकोव (2001, सेंट पीटर्सबर्ग) — विज्ञान-कथा लेखक, भाषाविद् और अपनी कृत्रिम भाषा के रचनाकार। [«दो साम्राज्यों की गाथा»](https://litnet.com/ru/kovers-u10651270/stories) लघु-उपन्यास चक्र के लेखक।
